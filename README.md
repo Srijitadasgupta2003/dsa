@@ -1,4 +1,4 @@
-# DSA God Toolkit
+# DSA Ultimate Toolkit
 
 Your complete Java DSA mastery system. Aligned with NeetCode150 + Striver's A2Z.
 
